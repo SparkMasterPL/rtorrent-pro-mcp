@@ -1,0 +1,4 @@
+include SECURITY.md CHANGELOG.md CONTRIBUTING.md
+include examples/make_demo.py
+include tests/test_*.py
+global-exclude *.torrent *.pyc *.pem *.log *.env

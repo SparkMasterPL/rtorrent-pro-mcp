@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rtorrent-pro-mcp"
+version = "0.1.0rc1"
+description = "Privacy-focused read-only MCP monitor for rTorrent over HTTPS XML-RPC"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["mcp==2.3.0"]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["mcp", "rtorrent", "monitoring", "xmlrpc"]
+
+[project.scripts]
+rtorrent-pro-mcp = "rtorrent_pro_mcp.server:main"
